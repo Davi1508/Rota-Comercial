@@ -1,5 +1,5 @@
 // Leads de venda: o painel mostra o próximo lead e abre o WhatsApp com o número e a mensagem prontos.
-const MSG_PADRAO='Oi, tudo bem? Vi que vocês estão buscando representantes comerciais. Eu criei o Rota Comercial, um app de celular em que o representante tira o pedido na hora, com catálogo e fotos, e acompanha a comissão de cada cliente. Custa R$ 29,90 por mês e tem 7 dias grátis.\n\nDá para ver funcionando sem cadastro: https://rotacomercial.app.br/?exemplo=1\n\nPosso te mostrar em 2 minutos?';
+const MSG_PADRAO='Oi, tudo bem? Vi que vocês estão buscando representantes comerciais. Eu criei o Rota Comercial, um app de celular em que o representante tira o pedido na hora, com catálogo e fotos, e acompanha a comissão de cada cliente. Custa R$ 29,90 por mês e tem '+(Date.now()<Date.parse('2027-02-01T00:00:00-03:00')?'1 mês grátis para quem se cadastrar até 31/01':'7 dias grátis')+'.\n\nDá para ver funcionando sem cadastro: https://rotacomercial.app.br/?exemplo=1\n\nPosso te mostrar em 2 minutos?';
 const ST_LEAD={novo:'A contatar',contatado:'Contatado',respondeu:'Respondeu',cliente:'Virou cliente',sem_interesse:'Sem interesse'};
 const PRI_LEAD={alta:0,media:1,baixa:2};
 let leads=[],filtroLead='novo',pulados=new Set(),abertoLead=null,novoLeadAberto=false;

@@ -259,7 +259,7 @@ function renderEntrada(){
       ${criar?`<label class="f" for="cNome">Seu nome</label><input id="cNome" type="text" autocomplete="given-name" maxlength="40" value="${esc(contaNome||NOME)}" placeholder="Como quer ser chamado">`:''}
       ${campoEmail(!criar)}${campoSenha(criar)}
       ${entradaMsg?`<div class="erro">${esc(entradaMsg)}</div>`:''}
-      ${tsAtivo()?'<div id="ts-box" class="ts-box"></div>':''}<button class="btn"${car?' disabled':''}>${car?(criar?'Criando conta…':'Entrando…'):(criar?'Começar 7 dias grátis':'Entrar')}</button>
+      ${tsAtivo()?'<div id="ts-box" class="ts-box"></div>':''}<button class="btn"${car?' disabled':''}>${car?(criar?'Criando conta…':'Entrando…'):(criar?`Começar ${window.DIAS_TESTE||7} dias grátis`:'Entrar')}</button>
       </form>
       ${criar?'<p class="en-nota">Sem cartão de crédito. Seus dados deste aparelho vão junto para a conta.</p><p class="en-nota">Ao criar a conta, você concorda com os <a href="termos.html" target="_blank" rel="noopener">Termos de uso</a> e a <a href="privacidade.html" target="_blank" rel="noopener">Política de privacidade</a>.</p>':'<button type="button" class="en-link" data-en-modo="esqueci">Esqueci minha senha</button>'}`;
   }
